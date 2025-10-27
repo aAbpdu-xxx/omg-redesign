@@ -12,9 +12,9 @@ body {
   --breakpoint-3xl: 1650px;
   --breakpoint-4xl: 2200px;
 
-  --midnight-purple: #210243;
-  --crimson-rose: #e21a3f;
-  --sky-blue: #29c5ff;
+  --color-midnight-purple: #210243;
+  --color-crimson-rose: #e21a3f;
+  --color-sky-blue: #29c5ff;
 }
 
 @utility navbar-container {
