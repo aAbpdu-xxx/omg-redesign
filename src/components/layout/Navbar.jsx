@@ -30,7 +30,7 @@ const Navbar = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-  
+
   useEffect(() => {
     document.body.style.overflow = nav ? "hidden" : "auto";
   }, [nav]);
@@ -75,7 +75,7 @@ const Navbar = () => {
   return (
     <header
       className={`fixed top-0 right-0 left-0 z-50 transition-colors duration-300 ease-linear ${
-        isScrolled ? "bg-black/20 backdrop-blur-xs" : "bg-transparent"
+        isScrolled ? "bg-black/20 backdrop-blur-sm" : "bg-transparent"
       }`}
     >
       <div
@@ -97,7 +97,7 @@ const Navbar = () => {
                 <li key={key}>
                   <Link
                     to={href}
-                    className={`relative block px-4 text-sm font-black tracking-widest whitespace-nowrap uppercase transition-colors duration-300 ${
+                    className={`relative block px-4 text-sm font-black tracking-widest whitespace-nowrap uppercase transition-colors duration-300 hover:text-crimson-rose ${
                       isActive ? "text-crimson-rose" : "text-white"
                     }`}
                     aria-current={isActive ? `${label} Page` : undefined}
@@ -160,7 +160,7 @@ const Navbar = () => {
       {/* Mobile Menu */}
       <div
         ref={menuRef}
-        className={`padding-container fixed top-0 left-0 z-50 h-full w-full bg-transparent p-4 lg:hidden ${
+        className={`padding-container fixed top-0 left-0 z-50 h-full w-full bg-white p-4 lg:hidden ${
           nav ? "block" : "pointer-events-none"
         }`}
       >
